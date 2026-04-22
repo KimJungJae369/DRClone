@@ -1,0 +1,11 @@
+section{
+    padding: 50px 60px;
+}
+
+@media screen and (max-width: 768px) {
+    
+    
+    section{
+        padding: 50px 20px;
+    }
+}
